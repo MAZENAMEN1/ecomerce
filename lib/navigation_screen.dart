@@ -10,6 +10,8 @@ import 'package:flutter/material.dart';
 class NavigationScreen extends StatefulWidget {
   NavigationScreen({super.key});
 
+  static String id='NavigationScreen';
+
   @override
   State<NavigationScreen> createState() => _NavigationScreenState();
 }

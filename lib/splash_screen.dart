@@ -1,11 +1,15 @@
 import 'dart:async';
 
+import 'package:day4_application_1/cart_screen.dart';
 import 'package:day4_application_1/home_screen.dart';
+import 'package:day4_application_1/navigation_screen.dart';
 import 'package:flutter/material.dart';
 
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
+
+  static String id="SplashScreen";
 
   @override
   State<SplashScreen> createState() => _HomeScreenState();
@@ -17,10 +21,8 @@ class _HomeScreenState extends State<SplashScreen> {
     super.initState();
     Timer(
       Duration(seconds: 3),
-      () => Navigator.push(
-        context,
-        MaterialPageRoute(builder: (context) => HomeScreen()),
-      ),
+      () => Navigator.pushNamed(context, CartScreen.id)
+      
     );
   }
 
